@@ -11,11 +11,6 @@ import com.example.delivery_system.Service.R_vendorService;
 
 public class R_vendorController {
     private R_vendorService r_vendorService;
-    ///fill the code
-    /// add methods for CRUD operations on R_vendorEntity for post and get;
-    /// write controller logic for getallR_vendors and addR_vendor methods
-    /// here when rider entity ri_status is yes then the d_vendor gives product to rider and rider delivers the product to r_vendor if no the process wont'occur;
-    /// give code accordingly;
      @GetMapping("/r_vendors")
     public String getallR_vendors() {
         return r_vendorService.getallR_vendors();
