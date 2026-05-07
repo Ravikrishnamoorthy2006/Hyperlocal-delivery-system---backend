@@ -12,8 +12,6 @@ import com.example.delivery_system.Service.D_vendorService;
 
 public class D_vendorController {
     private D_vendorService d_vendorService;
-    ///fill the code
-    /// add methods for CRUD operations on D_vendorEntity for post and get;
     @GetMapping("/d_vendors")
     public String getallD_vendors() {
         return d_vendorService.getallD_vendors();
